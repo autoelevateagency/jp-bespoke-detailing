@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter, Manrope } from "next/font/google";
 
 import { DictionaryProvider } from "@/context/DictionaryContext";
@@ -28,6 +28,12 @@ const dictionary = getDictionary(DEFAULT_LOCALE);
 export const metadata: Metadata = {
   title: dictionary.meta.title,
   description: dictionary.meta.description,
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
 };
 
 export default function RootLayout({

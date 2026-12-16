@@ -2,9 +2,11 @@
 
 import { useEffect, useState, type ReactElement } from "react";
 
+import { Button } from "@/components/ui/Button/Button";
 import { useDictionary } from "@/context/DictionaryContext";
 import { SITE } from "@/data/site";
-import { Button } from "@/components/ui/Button/Button";
+
+const DESKTOP_NAV_MIN = 861;
 
 export const Nav = (): ReactElement => {
   const { dictionary } = useDictionary();
@@ -22,13 +24,48 @@ export const Nav = (): ReactElement => {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  useEffect(() => {
+    const onResize = (): void => {
+      if (window.innerWidth >= DESKTOP_NAV_MIN) {
+        setOpen(false);
+      }
+    };
+
+    window.addEventListener("resize", onResize);
+    return () => window.removeEventListener("resize", onResize);
+  }, []);
+
+  useEffect(() => {
+    document.body.classList.toggle("nav-open", open);
+
+    const onKeyDown = (event: KeyboardEvent): void => {
+      if (event.key === "Escape") {
+        setOpen(false);
+      }
+    };
+
+    if (open) {
+      window.addEventListener("keydown", onKeyDown);
+    }
+
+    return () => {
+      document.body.classList.remove("nav-open");
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [open]);
+
   const closeMenu = (): void => {
     setOpen(false);
   };
 
   return (
-    <nav id="nav" className={solid ? "solid" : undefined}>
-      <a className="logo" href="#top" aria-label={nav.homeAria} onClick={closeMenu}>
+    <nav id="nav" className={solid || open ? "solid" : undefined}>
+      <a
+        className="logo"
+        href="#top"
+        aria-label={nav.homeAria}
+        onClick={closeMenu}
+      >
         {SITE.logoSrc ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img src={SITE.logoSrc} alt={SITE.name} />
@@ -43,6 +80,7 @@ export const Nav = (): ReactElement => {
         type="button"
         aria-expanded={open}
         aria-controls="links"
+        aria-label={nav.menu}
         onClick={() => setOpen((value) => !value)}
       >
         {nav.menu}
