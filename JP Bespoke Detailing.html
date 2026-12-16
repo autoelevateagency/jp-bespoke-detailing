@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JP Bespoke Detailing | Premium Mobile Car Detailing in County Durham &amp; North Yorkshire</title>
+<meta name="claude:search" content="Homepage for JP Bespoke Detailing, a premium mobile car detailing business serving County Durham and North Yorkshire. Visitors browse services and work, then request a free quote by email or Instagram. Dark automotive editorial look with red accents and porcelain sections. Photo slots are placeholders awaiting the owner's own photography.">
+<meta name="description" content="Premium mobile car detailing across County Durham and North Yorkshire. Professional vehicle care at your location. Request a free quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--obs:#090A0C;--red:#D71920;--sil:#C3C6CA;--por:#F3F2EF;--gra:#242629;--wht:#FFFFFF;
+--h:'Manrope','Helvetica Neue',Arial,sans-serif;--b:'Inter',Arial,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;font:400 1rem/1.6 var(--b);background:var(--obs);color:var(--wht)}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--h);margin:0;line-height:.95;letter-spacing:-.02em;font-weight:800;text-transform:uppercase}
+h2{font-size:clamp(2.2rem,6vw,5rem)}
+p{margin:0;max-width:46ch}
+.label{font:600 .72rem var(--h);letter-spacing:.22em;text-transform:uppercase;color:var(--sil);margin-bottom:1.2rem}
+.light .label{color:#5b5e63}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+section{padding:clamp(4.5rem,10vw,9rem) clamp(1.25rem,5vw,4.5rem)}
+.wrap{max-width:1280px;margin:0 auto}
+.btn{display:inline-block;font:600 .8rem var(--h);letter-spacing:.14em;text-transform:uppercase;padding:1.05rem 1.7rem;border:1px solid currentColor;transition:background .25s,color .25s,border-color .25s}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+.btn.red:hover{background:#fff;color:var(--obs);border-color:#fff}
+.btn.line:hover{border-color:var(--red);color:var(--red)}
+/* photo slots: set data-src to a real image path to replace */
+.ph{position:relative;overflow:hidden;background:linear-gradient(160deg,#17191c,#0d0e10);background-size:cover;background-position:center}
+.ph::after{content:attr(data-note);position:absolute;inset:auto 1rem 1rem 1rem;font:500 .7rem var(--b);color:#6f7378;letter-spacing:.04em}
+.ph.has::after{display:none}
+.ph>i{position:absolute;inset:0;background:inherit;transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.ph:hover>i{transform:scale(1.04)}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:calc(1rem + env(safe-area-inset-top,0px)) clamp(1.25rem,5vw,4.5rem) 1rem;background:linear-gradient(#090A0Cee,#090A0C00);transition:background .3s}
+nav.solid{background:#090A0Cf2}
+.logo{font:800 .95rem var(--h);letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center;gap:.7rem}
+.logo img{height:42px;width:auto;display:block}
+.logo b{color:var(--red)}
+.links{display:flex;gap:2rem;align-items:center;font:600 .74rem var(--h);letter-spacing:.14em;text-transform:uppercase}
+.links a:not(.btn):hover{color:var(--red)}
+.links .btn{padding:.8rem 1.2rem}
+.burger{display:none;background:none;border:0;color:#fff;font:600 .75rem var(--h);letter-spacing:.14em;text-transform:uppercase;padding:.6rem 0}
+/* hero */
+#top{min-height:100svh;display:grid;align-items:end;position:relative;padding-top:7rem;isolation:isolate}
+#top .ph{position:absolute;inset:0;z-index:-2}
+#top::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#090A0C 8%,#090A0C00 70%),linear-gradient(0deg,#090A0C 0,#090A0C00 45%)}
+#top h1{font-size:clamp(3rem,11vw,10rem);max-width:9ch;color:var(--wht)}
+#top h1 span{display:block;color:var(--sil)}
+#top .in{display:flex;flex-direction:column;gap:2rem}
+#top .row{display:flex;flex-wrap:wrap;gap:2.5rem;align-items:end;justify-content:space-between;border-top:1px solid #ffffff26;padding-top:1.6rem}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.redline{width:3.5rem;height:3px;background:var(--red);margin-bottom:1.5rem}
+.hero-in{animation:rise 1s .1s both cubic-bezier(.2,.7,.2,1)}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+/* services */
+.light{background:var(--por);color:var(--obs)}
+.svc{border-top:1px solid #090A0C33}
+.svc a{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(1.5rem,5vw,5rem);align-items:center;padding:2.2rem 0;border-bottom:1px solid #090A0C33}
+.svc a:nth-child(even){grid-template-columns:1fr 1.1fr}
+.svc a:nth-child(even) .ph{order:2}
+.svc .ph{aspect-ratio:16/10}
+.svc a:nth-child(2) .ph{aspect-ratio:1/1;max-width:78%}
+.svc a:nth-child(3) .ph{aspect-ratio:21/9}
+.svc h3{font-size:clamp(1.8rem,4.5vw,3.6rem);margin-bottom:1rem;transition:color .25s}
+.svc a:hover h3{color:var(--red)}
+.svc p{color:#44474c;margin-bottom:1.4rem}
+.svc em{font:600 .74rem var(--h);font-style:normal;letter-spacing:.14em;text-transform:uppercase;border-bottom:2px solid var(--red);padding-bottom:.2rem}
+.head{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;align-items:end;margin-bottom:3.5rem}
+.head h2{max-width:13ch}
+/* approach */
+.dark2{background:var(--gra)}
+.ap{display:grid;grid-template-columns:5fr 7fr;gap:clamp(2rem,6vw,6rem);align-items:center}
+.ap .ph{aspect-ratio:4/5}
+.ap h2{margin-bottom:2.2rem}
+.ap ul{list-style:none;margin:2.5rem 0 0;padding:0;border-top:1px solid #ffffff26}
+.ap li{padding:1.1rem 0;border-bottom:1px solid #ffffff26;display:flex;gap:1.5rem;justify-content:space-between;font:600 .95rem var(--h)}
+.ap li span{font:400 .95rem var(--b);color:var(--sil);max-width:30ch;text-align:right}
+/* portfolio */
+.white{background:#fff;color:var(--obs)}
+.g{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(.8rem,2vw,1.5rem);align-items:start}
+.g .ph{width:100%}
+.g .a{grid-column:1/8;aspect-ratio:4/3}
+.g .b{grid-column:9/13;aspect-ratio:3/4;margin-top:6rem}
+.g .c{grid-column:1/13;aspect-ratio:21/9}
+.g .d{grid-column:2/6;aspect-ratio:1/1}
+.g .e{grid-column:7/13;aspect-ratio:3/2;margin-top:3rem}
+.cap{font:500 .72rem var(--b);color:#5b5e63;margin-top:.6rem;letter-spacing:.04em}
+.fig{display:block}
+.g>.a,.g>.b,.g>.c,.g>.d,.g>.e{min-width:0}
+/* mobile */
+.mob{position:relative;isolation:isolate;min-height:90vh;display:grid;align-items:end}
+.mob>.ph{position:absolute;inset:0;z-index:-2}
+.mob::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#090A0C 12%,#090A0C66 70%)}
+.mob h2{max-width:11ch;margin-bottom:2rem}
+.areas{display:flex;gap:2.5rem;flex-wrap:wrap;margin-top:2.5rem;font:800 1.1rem var(--h);letter-spacing:.06em;text-transform:uppercase}
+.areas span{border-left:3px solid var(--red);padding-left:.8rem}
+/* enquiry */
+.enq{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem)}
+.enq h2{margin-bottom:1.6rem}
+.enq .area{font:800 1.5rem var(--h);text-transform:uppercase;line-height:1.3;margin:2rem 0}
+.mail{font:600 1rem var(--h);border-bottom:2px solid var(--red);padding-bottom:.15rem}
+form{display:grid;gap:1.1rem}
+label{display:grid;gap:.4rem;font:600 .72rem var(--h);letter-spacing:.14em;text-transform:uppercase;color:#44474c}
+input,select,textarea{font:400 1rem var(--b);padding:.9rem 0;border:0;border-bottom:1px solid #090A0C66;background:transparent;color:var(--obs);border-radius:0;width:100%}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--red)}
+form .btn{justify-self:start;cursor:pointer;margin-top:.6rem}
+.note{font-size:.8rem;color:#5b5e63}
+/* footer */
+footer{background:var(--obs);padding:4rem clamp(1.25rem,5vw,4.5rem) 2.5rem}
+.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:3rem;padding-bottom:3rem;border-bottom:1px solid #ffffff26}
+footer p,footer li,footer a{color:var(--sil);font-size:.9rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+footer a:hover{color:var(--red)}
+footer h4{font:600 .72rem var(--h);letter-spacing:.2em;text-transform:uppercase;margin:0 0 1rem;color:#fff}
+.copy{padding-top:1.5rem;font-size:.78rem;color:#7d8187;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+@media(max-width:860px){
+ .links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--obs);flex-direction:column;align-items:flex-start;gap:0;padding:1rem clamp(1.25rem,5vw,4.5rem) 2rem}
+ .links.open{display:flex}.links a{padding:.9rem 0;width:100%;border-bottom:1px solid #ffffff1f}.links .btn{margin-top:1rem;text-align:center;width:100%;border-bottom:1px solid var(--red)}
+ .burger{display:block}
+ .svc a,.svc a:nth-child(even),.ap,.enq,.ft{grid-template-columns:1fr}
+ .svc a:nth-child(even) .ph{order:0}.svc a:nth-child(2) .ph{max-width:100%}.svc a:nth-child(3) .ph{aspect-ratio:16/10}
+ .g .a,.g .b,.g .c,.g .d,.g .e{grid-column:1/13;margin-top:0}
+ .g .b,.g .d{grid-column:1/10}.g .c{aspect-ratio:16/10}
+ .ap li{flex-direction:column;gap:.3rem}.ap li span{text-align:left}
+ #top h1{font-size:clamp(2.8rem,15vw,5rem)}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav id="nav">
+ <a class="logo" href="#top" aria-label="JP Bespoke Detailing home">
+  <!-- Replace with the original logo file: set src to your logo image -->
+  <img id="logo" alt="" hidden><span id="wm">JP <b>Bespoke</b> Detailing</span>
+ </a>
+ <button class="burger" id="burger" aria-expanded="false" aria-controls="links">Menu</button>
+ <div class="links" id="links">
+  <a href="#top">Home</a><a href="#services">Services</a><a href="#work">Our Work</a><a href="#approach">The JP Approach</a><a href="#contact">Contact</a>
+  <a class="btn red" href="#contact">Get a free quote</a>
+ </div>
+</nav>
+
+<main>
+<section id="top">
+ <div class="ph" data-slot="hero" data-note="Hero photo: dark, glossy, premium vehicle (replace with JP work)" role="img" aria-label="Premium vehicle with a deep gloss finish"><i></i></div>
+ <div class="wrap in hero-in" style="width:100%">
+  <div class="redline"></div>
+  <h1>The art of a bespoke <span>finish.</span></h1>
+  <div class="row">
+   <p style="color:var(--sil)">Premium mobile detailing across County Durham and North Yorkshire. Professional vehicle care, delivered with attention to every detail.</p>
+   <div class="cta"><a class="btn red" href="#contact">Request a free quote</a><a class="btn line" href="#work">Explore our work</a></div>
+  </div>
+ </div>
+</section>
+
+<section id="services" class="light">
+ <div class="wrap">
+  <div class="head"><div><div class="label">The detailing experience</div><h2>Every vehicle deserves a bespoke approach.</h2></div></div>
+  <!-- Service names are placeholders: confirm against JP's actual offering before launch -->
+  <div class="svc">
+   <a href="#contact" data-service="Exterior detailing"><div class="ph" data-slot="svc1" data-note="Photo: exterior paintwork close-up" role="img" aria-label="Exterior paintwork detail"><i></i></div><div><h3>Exterior</h3><p>Paintwork cared for with a focus on finish and clarity.</p><em>Enquire</em></div></a>
+   <a href="#contact" data-service="Interior detailing"><div class="ph" data-slot="svc2" data-note="Photo: interior detail" role="img" aria-label="Vehicle interior detail"><i></i></div><div><h3>Interior</h3><p>Every surface treated to suit the vehicle in front of us.</p><em>Enquire</em></div></a>
+   <a href="#contact" data-service="Wheels and finishing"><div class="ph" data-slot="svc3" data-note="Photo: wheels or finishing detail" role="img" aria-label="Wheel and finishing detail"><i></i></div><div><h3>Wheels &amp; finishing</h3><p>The details that complete the car.</p><em>Enquire</em></div></a>
+  </div>
+ </div>
+</section>
+
+<section id="approach" class="dark2">
+ <div class="wrap ap">
+  <div class="ph" data-slot="approach" data-note="Photo: macro close-up of paint, foam or tools" role="img" aria-label="Close-up of detailing work"><i></i></div>
+  <div>
+   <div class="label">The JP approach</div>
+   <h2>Detailing is personal. So is the finish.</h2>
+   <p style="color:var(--sil)">Every enquiry starts with your vehicle and what you need from it. Get in touch and tell us about it.</p>
+   <ul>
+    <li>Your vehicle <span>Treated according to its own requirements.</span></li>
+    <li>Attention to detail <span>Care in how the work is done and presented.</span></li>
+    <li>Mobile <span>We come to you.</span></li>
+    <li>Personal <span>Quotes and questions answered directly.</span></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section id="work" class="white">
+ <div class="wrap">
+  <div class="label">The portfolio</div>
+  <h2 style="margin-bottom:4rem;max-width:12ch">The finish speaks for itself.</h2>
+  <!-- Replace each slot with real JP customer photography. No stock images presented as JP work. -->
+  <div class="g">
+   <figure class="fig a" style="margin:0"><div class="ph a" style="aspect-ratio:4/3;grid-column:auto" data-slot="w1" data-note="JP customer vehicle 1 (landscape)" role="img" aria-label="JP Bespoke Detailing vehicle finish"><i></i></div></figure>
+   <figure class="fig b" style="margin:0"><div class="ph" style="aspect-ratio:3/4" data-slot="w2" data-note="Vehicle 2 (portrait)" role="img" aria-label="JP Bespoke Detailing vehicle detail"><i></i></div></figure>
+   <figure class="fig c" style="margin:0"><div class="ph" style="aspect-ratio:inherit" data-slot="w3" data-note="Full-width moment (wide)" role="img" aria-label="JP Bespoke Detailing wide vehicle shot"><i></i></div></figure>
+   <figure class="fig d" style="margin:0"><div class="ph" style="aspect-ratio:1/1" data-slot="w4" data-note="Vehicle 4 (square)" role="img" aria-label="JP Bespoke Detailing close-up"><i></i></div></figure>
+   <figure class="fig e" style="margin:0"><div class="ph" style="aspect-ratio:3/2" data-slot="w5" data-note="Vehicle 5 (landscape)" role="img" aria-label="JP Bespoke Detailing completed vehicle"><i></i></div></figure>
+  </div>
+  <p style="margin-top:3rem"><a class="btn line" href="https://www.instagram.com/jpbespokedetailing/" target="_blank" rel="noopener">More on Instagram</a></p>
+ </div>
+</section>
+
+<section class="mob">
+ <div class="ph" data-slot="mobile" data-note="Photo: JP working on a vehicle at a customer's location" role="img" aria-label="Mobile detailing at the customer's location"><i></i></div>
+ <div class="wrap" style="width:100%">
+  <div class="label">Premium care, at your location</div>
+  <h2>Exceptional detailing. Without the journey.</h2>
+  <p style="color:var(--sil)">JP Bespoke Detailing comes to you, so your vehicle never has to leave your home or workplace.</p>
+  <div class="areas"><span>County Durham</span><span>North Yorkshire</span></div>
+ </div>
+</section>
+
+<section id="contact" class="light">
+ <div class="wrap enq">
+  <div>
+   <div class="label">Your next detail starts here</div>
+   <h2>Ready for a bespoke finish?</h2>
+   <p style="margin-top:1.6rem;color:#44474c">Looking for premium mobile detailing across County Durham or North Yorkshire? Get in touch today for a free quote.</p>
+   <div class="area">County Durham<br>North Yorkshire</div>
+   <p><a class="mail" href="mailto:contact@jpbespokedetailing.com">contact@jpbespokedetailing.com</a></p>
+   <p style="margin-top:1.8rem"><a class="btn line" href="https://www.instagram.com/jpbespokedetailing/" target="_blank" rel="noopener">Message on Instagram</a></p>
+  </div>
+  <form id="f">
+   <label>Name<input name="n" required autocomplete="name"></label>
+   <label>Email<input name="e" type="email" required autocomplete="email"></label>
+   <label>Vehicle make and model<input name="v" required></label>
+   <label>Service required<select name="s" id="svc"><option>Exterior detailing</option><option>Interior detailing</option><option>Wheels and finishing</option><option>Not sure yet</option></select></label>
+   <label>Message<textarea name="m" rows="3"></textarea></label>
+   <button class="btn red" type="submit">Request your free quote</button>
+   <p class="note">This opens your email app with the enquiry ready to send.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="ft">
+   <div>
+    <div class="logo" style="margin-bottom:1rem"><span>JP <b>Bespoke</b> Detailing</span></div>
+    <p>Premium mobile detailing across County Durham and North Yorkshire.</p>
+    <p style="margin-top:1.5rem"><a class="btn red" href="#contact">Get a free quote</a></p>
+   </div>
+   <div><h4>Explore</h4><ul><li><a href="#services">Services</a></li><li><a href="#work">Our Work</a></li><li><a href="#approach">The JP Approach</a></li></ul></div>
+   <div><h4>Contact</h4><ul><li>County Durham &amp; North Yorkshire</li><li><a href="mailto:contact@jpbespokedetailing.com">contact@jpbespokedetailing.com</a></li><li><a href="https://www.instagram.com/jpbespokedetailing/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/share/1NcRHH2SDw/" target="_blank" rel="noopener">Facebook</a></li></ul></div>
+  </div>
+  <div class="copy"><span>&copy; <span id="yr">2026</span> JP Bespoke Detailing</span></div>
+ </div>
+</footer>
+
+<script>
+// IMAGE SLOTS: add real photos here, e.g. hero:"images/hero.jpg"
+var IMAGES={hero:"",svc1:"",svc2:"",svc3:"",approach:"",w1:"",w2:"",w3:"",w4:"",w5:"",mobile:""};
+// LOGO: set to the original logo file path, e.g. "images/jp-logo.png"
+var LOGO="";
+document.querySelectorAll('.ph').forEach(function(el){
+ var s=IMAGES[el.dataset.slot];
+ if(s){el.classList.add('has');var i=el.querySelector('i');if(i)i.style.backgroundImage='url("'+s+'")';el.style.backgroundImage='url("'+s+'")';}
+});
+if(LOGO){var l=document.getElementById('logo');l.src=LOGO;l.alt="JP Bespoke Detailing";l.hidden=false;document.getElementById('wm').hidden=true;}
+var nav=document.getElementById('nav');
+addEventListener('scroll',function(){nav.classList.toggle('solid',scrollY>40)},{passive:true});
+var b=document.getElementById('burger'),L=document.getElementById('links');
+b.addEventListener('click',function(){var o=L.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+L.addEventListener('click',function(e){if(e.target.tagName==='A'){L.classList.remove('open');b.setAttribute('aria-expanded',false)}});
+document.querySelectorAll('.svc a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('svc').value=a.dataset.service})});
+document.getElementById('f').addEventListener('submit',function(e){
+ e.preventDefault();var d=new FormData(e.target);
+ var body="Name: "+d.get('n')+"\nEmail: "+d.get('e')+"\nVehicle: "+d.get('v')+"\nService: "+d.get('s')+"\n\n"+d.get('m');
+ location.href="mailto:contact@jpbespokedetailing.com?subject="+encodeURIComponent("Free quote request: "+d.get('v'))+"&body="+encodeURIComponent(body);
+});
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
