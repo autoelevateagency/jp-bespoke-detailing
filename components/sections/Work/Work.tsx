@@ -9,9 +9,9 @@ import { useDictionary } from "@/context/DictionaryContext";
 import { SITE } from "@/data/site";
 
 const SLOT_STYLES: Record<string, CSSProperties> = {
-  a: { aspectRatio: "4 / 3", gridColumn: "auto" },
+  a: { aspectRatio: "4 / 3" },
   b: { aspectRatio: "3 / 4" },
-  c: { aspectRatio: "inherit" },
+  c: { aspectRatio: "21 / 9" },
   d: { aspectRatio: "1 / 1" },
   e: { aspectRatio: "3 / 2" },
 };
